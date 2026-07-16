@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="dff2db8a2f8a4350d249898a6fa4e34b" extends="task" label="Solicitud" max_length="40" name="x_2133330_mesa_d_0_solicitud" type="collection">
+        <element choice="1" label="Categoria" mandatory="true" max_length="40" name="categoria" type="choice">
+            <choice/>
+        </element>
+        <element label="Monto estimado" mandatory="true" max_length="20" name="monto_estimado" type="currency"/>
+        <element label="Solicitante" mandatory="true" max_length="32" name="solicitante" reference="sys_user" reference_qual="active=true^EQ" reference_qual_condition="active=true^EQ" type="reference"/>
+        <element label="Fecha resolucion" mandatory="true" max_length="40" name="fecha_resolucion" type="glide_date_time"/>
+        <element label="Email solicitante" max_length="100" name="email_solicitante" read_only="true" read_only_option="client_script_modifiable" type="string"/>
+    </element>
+</database>

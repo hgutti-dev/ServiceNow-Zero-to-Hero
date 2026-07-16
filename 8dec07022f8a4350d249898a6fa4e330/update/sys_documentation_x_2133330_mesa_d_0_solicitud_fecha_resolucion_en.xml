@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="fecha_resolucion" label="Fecha resolucion" language="en" table="x_2133330_mesa_d_0_solicitud">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>fecha_resolucion</element>
+            <help/>
+            <hint/>
+            <label>Fecha resolucion</label>
+            <language>en</language>
+            <name>x_2133330_mesa_d_0_solicitud</name>
+            <plural>Fecha resolucions</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-14 20:32:36</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Fecha resolucion</sys_name>
+            <sys_package display_value="Mesa de Servicios Interna " source="x_2133330_mesa_d_0">8dec07022f8a4350d249898a6fa4e330</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Mesa de Servicios Interna ">8dec07022f8a4350d249898a6fa4e330</sys_scope>
+            <sys_update_name>sys_documentation_x_2133330_mesa_d_0_solicitud_fecha_resolucion_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-14 20:32:36</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
