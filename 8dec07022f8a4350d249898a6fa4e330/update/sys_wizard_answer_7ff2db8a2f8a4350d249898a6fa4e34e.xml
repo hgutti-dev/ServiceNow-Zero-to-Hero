@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>Solicitud</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Solicitud</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">a0f89235086003100a22e9371c04a48a</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 19:47:35</sys_created_on>
+        <sys_id>7ff2db8a2f8a4350d249898a6fa4e34e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Solicitud</sys_name>
+        <sys_package display_value="Mesa de Servicios Interna " source="x_2133330_mesa_d_0">8dec07022f8a4350d249898a6fa4e330</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mesa de Servicios Interna ">8dec07022f8a4350d249898a6fa4e330</sys_scope>
+        <sys_update_name>sys_wizard_answer_7ff2db8a2f8a4350d249898a6fa4e34e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 19:47:35</sys_updated_on>
+        <table/>
+        <target_url>x_2133330_mesa_d_0_solicitud.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>
